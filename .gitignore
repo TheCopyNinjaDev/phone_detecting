@@ -61,6 +61,9 @@ cover/
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
+/phone_validator/rules.sqlite3*
+/data/
+.DS_Store
 
 # Flask stuff:
 instance/
